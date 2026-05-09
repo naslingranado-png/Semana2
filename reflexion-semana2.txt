@@ -1,0 +1,3 @@
+En esta actividad aprendí a usar la terminal para realizar tareas básicas como crear carpetas y archivos, y navegar entre directorios. Al principio me pareció un poco complicado porque todo se hace con comandos, pero con la práctica entendí mejor cómo funciona.
+También comprendí la importancia de comandos como pwd, ls, mkdir y cd, ya que permiten organizar la información de manera rápida y eficiente sin necesidad de usar el mouse. Esto es muy útil para trabajar de forma más profesional en sistemas informáticos.
+En conclusión, esta actividad me ayudó a mejorar mis habilidades tecnológicas y a perder el miedo al uso de la terminal, entendiendo que es una herramienta muy poderosa.
